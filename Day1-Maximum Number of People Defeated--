@@ -1,0 +1,14 @@
+class Solution {
+    int maxPeopleDefeated(int p) 
+    {
+        int i=1,res=0;
+        while(p>=i*i)
+        {
+            p=p-(i*i);
+            i++;
+            res++;
+        }
+        
+        return res;
+    }
+};
